@@ -37,3 +37,9 @@ npm run build && npm start   # production build
 - **Design system:** Tailwind tokens in `tailwind.config.js` (ink/accent/chart roles, validated
   categorical palette); shared primitives in `components/ui/*`; Recharts is `next/dynamic`-split so
   the chart bundle loads only on the dashboard.
+
+## Deployment (Vercel free tier)
+
+1. On [Vercel](https://vercel.com): **Add New → Project** → import this repository — Next.js is auto-detected.
+2. Add the env var `NEXT_PUBLIC_API_URL` = your Render API URL with `/api` (e.g. `https://doctor-tracker-api.onrender.com/api`).
+3. Deploy. Then set the backend's `CORS_ORIGIN` on Render to this Vercel URL so browser requests are accepted.
