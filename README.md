@@ -43,3 +43,46 @@ npm run build && npm start   # production build
 1. On [Vercel](https://vercel.com): **Add New → Project** → import this repository — Next.js is auto-detected.
 2. Add the env var `NEXT_PUBLIC_API_URL` = your Render API URL with `/api` (e.g. `https://doctor-tracker-api.onrender.com/api`).
 3. Deploy. Then set the backend's `CORS_ORIGIN` on Render to this Vercel URL so browser requests are accepted.
+
+## Visual evidence
+
+**Dashboard (desktop)** — KPI tiles, 30-day registration trend, patients-per-doctor bars, specialization and gender donuts, each with a data-table twin:
+
+![Dashboard desktop](docs/screenshots/dashboard-desktop.png)
+
+**Doctors directory (desktop)** — labeled filters in a single line on large screens, debounced search, numbered pagination:
+
+![Doctors desktop](docs/screenshots/doctors-desktop.png)
+
+**Doctor detail (desktop)** — profile header with live patient count and per-doctor patient list:
+
+![Doctor detail](docs/screenshots/doctor-detail-desktop.png)
+
+**Patients (desktop)** — condition/gender/doctor/date filters with responsive card layouts on mobile:
+
+![Patients desktop](docs/screenshots/patients-desktop.png)
+
+**Patient record (desktop)** — dedicated detail page with edit and delete:
+
+![Patient detail](docs/screenshots/patient-detail-desktop.png)
+
+**Account page (desktop)** — profile editing and password management:
+
+![Profile](docs/screenshots/profile-desktop.png)
+
+**Add doctor modal and delete confirmation:**
+
+![Add doctor modal](docs/screenshots/modal-add-doctor.png)
+![Confirm delete](docs/screenshots/modal-confirm-delete.png)
+
+**Mobile (390px)** — filters stack, tables become cards:
+
+<div>
+  <img src="docs/screenshots/dashboard-mobile.png" width="32%" alt="Dashboard mobile" />
+  <img src="docs/screenshots/doctors-mobile.png" width="32%" alt="Doctors mobile" />
+  <img src="docs/screenshots/login-mobile.png" width="32%" alt="Login mobile" />
+</div>
+
+**Login (desktop)** — split-screen brand panel with the auth card:
+
+![Login desktop](docs/screenshots/login-desktop.png)
